@@ -62,3 +62,7 @@ Melampaui spesifikasi dasar, fitur berikut sukses diimplementasikan:
 - **Creator Authorization JWT**: Admin wajib mendaftarkan akun untuk menyebarkan puzzle, memastikan teka-teki jelas kepemilikannya.
 - **Difficulty Grading Component**: Sistem pendeteksi rasio kesusahan puzzle dengan menghitung jumlah kata yang ditaruh, menampilkan badge 'Easy', 'Medium', atau 'Hard'.
 - **Live Penalties**: Fitur hint mengorbankan _time score_ leaderboard agar game lebih imbang.
+
+## Screenshot app
+<img width="1580" height="941" alt="Untitled" src="https://github.com/user-attachments/assets/3e05adc3-7cf6-496d-8ddc-c7384cc11450" />
+
