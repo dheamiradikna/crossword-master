@@ -931,7 +931,7 @@ function HomeView({ setHash }) {
         <div style={{ textAlign: 'center', marginTop: '5rem' }}>
             <h1 style={{ fontSize: '3.5rem', marginBottom: '1rem' }}>Crossword <span style={{ color: 'var(--accent)' }}>Master</span></h1>
             <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', marginBottom: '3rem', maxWidth: '600px', margin: '0 auto 3rem auto' }}>
-                The easiest way to create, share, and solve complex crosswords instantly. Built with Python and React.
+                The easiest way to create, share, and solve complex crosswords instantly.
             </p>
             <div style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center' }}>
                 <button className="btn" style={{ padding: '1rem 2rem', fontSize: '1.1rem' }} onClick={() => setHash('#admin')}>
